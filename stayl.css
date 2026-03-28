@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+body{
+    background: url(https://1884403144.rsc.cdn77.org/foto/cervanky-cesko-pocasi/MTIwMHg2MzAvc21hcnQvaW1n/9568491.jpg?v=0&st=MM4o9Ls8j0hPx4uBj77fGbujhZZz2rAMXj9vdGOByfA&ts=1600812000&e=0) no-repeat center/cover;
+    height: 700px;
+    width: 100%;
+}
+.namm{
+    width: 300px;
+    height: 70px;
+    border: 1px solid whitesmoke;
+    border-radius: 5px;
+    margin-left: 500px;
+    padding-left: 20px;
+    font-size: 22px;
+    background: transparent;
+    color: aliceblue;
+}
+a{
+    color: aliceblue;
+    font-size: 22px;
+    margin-left: 50px;
+}
+ul{
+    display: flex;
+    gap: 30px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 30px;
+}
+.bbbb{
+    position: relative;
+    right: 45px;
+    color: aliceblue;
+    font-size: 40px;
+}
+.nnn{
+    font-size: 50px;
+    color: aliceblue;
+}
+.font{
+    font-size: 55px;
+    color: aliceblue;
+}
+.dicc{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.kottaro{
+    font-size: 35px;
+    color: aliceblue;
+}
+.font22{
+    font-size: 40px;
+    margin-top: 50px;
+    color: aliceblue;
+}
+.oqfont{
+    color: aliceblue;
+    font-size: 30px;
+}
+.oq{
+    color: aliceblue;
+}
+.box{
+    width: 700px;
+    height: 400px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 50px;
+}
+.rasim11{
+    
+    width: 300px;
+    height: 400px;
+     
+}
+.oqqq12{
+    font-size: 50px;
+    color: aliceblue;
+    text-align: center;
+}
+input{
+    width: 300px;
+    height: 50px;
+    font-size: 20px;
+    padding-left: 30px;
+    border: 1px solid rgb(248, 248, 248);
+    background: transparent;
+    border-radius: 30px;
+    margin-left: 90px;
+    
+}
+input ::placeholder{
+    color: rgb(0, 0, 0);
+}
+.box1222{
+    width: 500px;
+    height: 400px;
+    backdrop-filter:  blur(20px);
+    border-radius: 50px;
+}
+.posishn{
+    position: relative;
+    right: 50px;
+    top: 5px;
+    font-size: 30px;
+    color: aliceblue;
+}
+.ddd{
+    background-color: rgb(255, 0, 0);
+    padding: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-left: 50px;
+}
+.gre{
+    color: gray;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.oq{
+    color: aliceblue;
+}
+.dic{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: aliceblue;
+}
+.kichkkk1{
+    margin-top: 2px;
+    width: 15px;
+    height: 15px;
+}
